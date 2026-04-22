@@ -1,0 +1,2 @@
+# DataScientist
+DataSıçantist oluyoruz
